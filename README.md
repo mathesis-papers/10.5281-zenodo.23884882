@@ -33,15 +33,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23884882/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23884882/b164660-chebfloor/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23884882/b164660-chebfloor/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/b164660-chebfloor/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/b164660-chebfloor/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23884882/b164660-chebfloor/slides/) ([sources](books/b164660-chebfloor/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23884882/b164660-chebfloor/films/) ([sources](books/b164660-chebfloor/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/b164660-chebfloor/slides/) ([sources](books/b164660-chebfloor/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/b164660-chebfloor/films/) ([sources](books/b164660-chebfloor/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23884882/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23884882-oeis-a164660-final-formula-29-may-2016-chebyshev-numerators-and-floor/mathesis-materials.json).
 
 ## Book and formalization
 
